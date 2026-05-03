@@ -3,7 +3,7 @@ import { AuthContext } from '../context/AuthContext';
 import axios from '../axios';
 
 const Settings = () => {
-  const { user, login } = useContext(AuthContext);
+  const { user } = useContext(AuthContext);
   const [name, setName] = useState(user?.name || '');
   const [currency, setCurrency] = useState(user?.currency || 'USD');
   const [password, setPassword] = useState('');
